@@ -1,0 +1,4 @@
+# Local SQLite database (created on first run)
+data/*.db
+data/*.db-wal
+data/*.db-shm
